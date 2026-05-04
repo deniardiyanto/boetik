@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\OneDrive\\Berijalan Technocenter (91730)\\Fr\\.net\\BOETIK\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\BOETIK.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BOETIK.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\OneDrive\\Berijalan Technocenter (91730)\\Fr\\.net\\BOETIK\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "D:\\OneDrive\\Berijalan Technocenter (91730)\\Fr\\.net\\BOETIK\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\OneDrive\\Berijalan Technocenter (91730)\\Fr\\.net\\BOETIK\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\OneDrive\\Berijalan Technocenter (91730)\\Fr\\.net\\BOETIK\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "D:\\OneDrive\\Berijalan Technocenter (91730)\\Fr\\.net\\BOETIK\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BOETIK.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BOETIK.props",
+      "PackagePath": "build\\BOETIK.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BOETIK.props",
+      "PackagePath": "buildMultiTargeting\\BOETIK.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BOETIK.props",
+      "PackagePath": "buildTransitive\\BOETIK.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,59 @@
+@page "/purchases"
+
+<PageTitle>Input Pembelian</PageTitle>
+
+<h3 class="mb-4">📦 Input Pembelian</h3>
+
+<EditForm Model="@purchaseModel" OnValidSubmit="SavePurchase">
+
+    <div class="form-card">
+
+        <label>Supplier</label>
+        <InputText @bind-Value="purchaseModel.SupplierName"
+                   class="form-control mb-3" />
+
+        <label>Produk</label>
+        <InputText @bind-Value="purchaseModel.ProductName"
+                   class="form-control mb-3" />
+
+        <label>Jumlah (Qty)</label>
+        <InputNumber @bind-Value="purchaseModel.Qty"
+                     class="form-control mb-3" />
+
+        <label>Harga</label>
+        <InputNumber @bind-Value="purchaseModel.Price"
+                     class="form-control mb-3" />
+
+        <button type="submit" class="save-btn">
+            💾 Simpan Pembelian
+        </button>
+
+    </div>
+
+</EditForm>
+
+@if (!string.IsNullOrEmpty(message))
+{
+    <div class="alert alert-success mt-3">
+        @message
+    </div>
+}
+
+@code {
+    private PurchaseFormModel purchaseModel = new();
+    private string message = "";
+
+    private void SavePurchase()
+    {
+        message = "Pembelian berhasil disimpan!";
+        purchaseModel = new();
+    }
+
+    public class PurchaseFormModel
+    {
+        public string SupplierName { get; set; } = "";
+        public string ProductName { get; set; } = "";
+        public decimal Qty { get; set; }
+        public decimal Price { get; set; }
+    }
+}
